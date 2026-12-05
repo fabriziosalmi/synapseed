@@ -78,6 +78,7 @@ export class SynapseedCodeLensProvider implements vscode.CodeLensProvider {
         return lenses;
     }
 
+    // slopless-disable-next-line VBC-077 -- memoized read: it fills the analysis cache on a miss
     private async getAnalysis(relPath: string): Promise<AnalyzeResult | null> {
         if (this.analysisCache.has(relPath)) {
             return this.analysisCache.get(relPath) ?? null;
