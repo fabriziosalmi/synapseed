@@ -19,6 +19,7 @@ export class DataCache {
         this.maxEntries = maxEntries;
     }
 
+    // slopless-disable-next-line VBC-077 -- an LRU read evicts expired entries and moves a hit to the end
     get<T>(key: string): T | undefined {
         const entry = this.store.get(key);
         if (!entry) { return undefined; }
