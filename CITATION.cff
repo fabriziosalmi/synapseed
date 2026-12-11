@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+type: software
+message: "If you use synapseed in research, benchmarks, or production documentation, please cite it as below."
+title: "synapseed"
+abstract: "Pure Rust Semantic AI Middleware"
+authors:
+  - family-names: "Salmi"
+    given-names: "Fabrizio"
+    alias: "fabriziosalmi"
+repository-code: "https://github.com/fabriziosalmi/synapseed"
+url: "https://github.com/fabriziosalmi/synapseed"
+license: "Apache-2.0"
+version: "4.31.0"
+date-released: "2026-10-18"
+keywords:
+  - "ai"
+  - "code-intelligence"
+  - "developer-tools"
+  - "mcp"
+  - "rust"
+  - "artificial-intelligence"
+  - "llm"
+  - "open-source"
