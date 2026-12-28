@@ -14,3 +14,7 @@ updates:
       # mermaid 12 breaks `npm ci` in docs/ (ERESOLVE).
       - dependency-name: "mermaid"
         update-types: ["version-update:semver-major"]
+      # katex 0.17+ is only accepted by mermaid 12 (mermaid 11 wants ^0.16),
+      # so a katex bump drags mermaid to 12 and breaks `npm ci` the same way.
+      - dependency-name: "katex"
+        versions: [">=0.17.0"]
